@@ -5,7 +5,7 @@
 **最新网址：[https://manwa.click/](https://manwa.click/)**
 
 [![入口状态](https://img.shields.io/badge/%E5%85%A5%E5%8F%A3-%E6%9C%89%E6%95%88-20C997)](https://manwa.click/)
-[![核验时间](https://img.shields.io/badge/%E6%A0%B8%E9%AA%8C-2026--11--16-232733)](https://manwa.click/manwa-address.html)
+[![核验时间](https://img.shields.io/badge/%E6%A0%B8%E9%AA%8C-2026--12--23-20C997)](https://manwa.click/manwa-address.html)
 
 ---
 
@@ -49,6 +49,9 @@
 | 最新地址与防走失 | <https://manwa.click/manwa-address.html> |
 | 使用教程 | <https://manwa.click/tutorial.html> |
 | 常见问题 | <https://manwa.click/faq.html> |
+| 更新记录（版本 / 页面修订日志） | <https://manwa.click/changelog.html> |
+| 官网实测月报（2026-12） | <https://manwa.click/site-report-2026-12.html> |
+| 更新订阅（RSS） | <https://manwa.click/feed.xml> |
 
 ## 关于「最新地址」的常见误解
 
