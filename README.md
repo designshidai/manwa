@@ -4,6 +4,8 @@
 
 **最新网址：[https://manwa.click/](https://manwa.click/)**
 
+**在线网页版：[https://manwaon.online/](https://manwaon.online/)**（免安装，浏览器直接打开就能读）
+
 [![入口状态](https://img.shields.io/badge/%E5%85%A5%E5%8F%A3-%E6%9C%89%E6%95%88-20C997)](https://manwa.click/)
 [![核验时间](https://img.shields.io/badge/%E6%A0%B8%E9%AA%8C-2026--12--23-20C997)](https://manwa.click/manwa-address.html)
 
@@ -36,12 +38,13 @@
 
 ## 常用直达入口
 
-以下入口都在同一主域名下，真实可用（末尾 `.html` 不可省略）：
+以下入口均在官方主域名 manwa.click 下（在线网页版为独立域名 manwaon.online），真实可用（末尾 `.html` 不可省略）：
 
 | 用途 | 地址 |
 | --- | --- |
 | 首页 | <https://manwa.click/> |
-| 网页版直接阅读 | <https://manwa.click/manwa-web.html> |
+| 在线网页版（直接阅读） | <https://manwaon.online/> |
+| 网页版使用说明 | <https://manwa.click/manwa-web.html> |
 | APP 下载 | <https://manwa.click/download.html> |
 | 安卓安装教程 | <https://manwa.click/android-install.html> |
 | iOS 安装说明 | <https://manwa.click/ios-install.html> |
